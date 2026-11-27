@@ -1,26 +1,6 @@
 UNIDAD 4 - PROGRAMACIÓN DE DISPOSITIVOS
-Lenguajes de Interfaz - Dr. José Luis Medina Jiménez
-Alumno: León Fernández Alexis Javier
-
-Todas las prácticas están hechas en MASM (ensamblador x86 de 32 bits) con la
-biblioteca Irvine32, en Visual Studio.
-
-
-====================================================================
-CÓMO COMPILAR
-====================================================================
-
-1. Crear un proyecto vacío en Visual Studio (o usar el proyecto de Irvine32
-   que se usa en clase).
-2. Clic derecho en el proyecto > Dependencias de compilación >
-   Personalizaciones de compilación > marcar "masm".
-3. Tener configurada la biblioteca Irvine32 (Irvine32.inc e Irvine32.lib).
-4. Poner la plataforma en x86 (no x64).
-5. Agregar los archivos de la práctica en "Archivos de código fuente".
-   - Práctica 01 y 03: solo el archivo main.asm.
-   - Práctica 02: main.c y Sumar.asm juntos en el mismo proyecto.
-6. Compilar y ejecutar con Ctrl + F5.
-
+8-9HRS Lenguajes de Interfaz - Dr. José Luis Medina Jiménez
+Alumno: León Fernández Alexis Javier 23171137
 
 ====================================================================
 PRÁCTICA 01 - COLORES Y MOVIMIENTO DEL CURSOR
@@ -43,23 +23,8 @@ Al compilar y ejecutar debe mostrar:
        AXYD
   4. Con otra tecla termina.
 
-Sintaxis usada:
-  INCLUDE Irvine32.inc   Agrega la biblioteca Irvine32 al programa.
-  .data                  Inicio de la sección de variables.
-  .code                  Inicio de la sección de instrucciones.
-  BYTE                   Variable de 1 byte. Se usa para guardar textos.
-  "texto", 0             Cadena de texto; el 0 marca dónde termina.
-  main PROC / main ENDP  Inicio y fin del procedimiento principal.
-  END main               Fin del archivo; indica que el programa empieza en main.
-  mov destino, origen    Copia un valor (mover).
-  call nombre            Llama a un procedimiento.
-  OFFSET variable        Dirección de memoria de una variable.
-  exit                   Termina el programa.
-  eax, edx               Registros de 32 bits.
-  dl, dh                 Partes de 8 bits del registro EDX.
-  1110b                  Número escrito en binario (la b del final).
 
-Procedimientos de Irvine32:
+Procedimientos :
   SetTextColor   Cambia el color. EAX = color de letra + (color de fondo * 16).
   Clrscr         Limpia la pantalla.
   WriteString    Escribe el texto cuya dirección está en EDX.
@@ -83,25 +48,9 @@ lo imprime: "Resultado: 33".
 Al compilar y ejecutar debe mostrar:
   Resultado: 33
 
-Si sale un error de "unresolved external symbol _Sumar@8", revisar que
-Sumar.asm esté en el proyecto y que en main.c diga __stdcall.
+Si sale un error de "unresolved external symbol _Sumar@8", VA revisar que Sumar.asm esté en el proyecto y que en main.c diga __stdcall.
 
-Sintaxis de ensamblador (Sumar.asm):
-  OPTION casemap:none    Distingue mayúsculas de minúsculas, para que el
-                         nombre "Sumar" sea igual al que usa C.
-  PROC PUBLIC            Procedimiento que pueden usar otros archivos.
-  primero:SDWORD         Parámetro entero de 32 bits con signo (igual que int).
-  add destino, origen    Suma: destino = destino + origen.
-  ret                    Regresa al lugar desde donde se llamó.
-  END                    Fin del archivo (sin main, porque main está en C).
 
-Sintaxis de C (main.c):
-  #include <stdio.h>     Agrega la biblioteca para usar printf.
-  int                    Número entero.
-  __stdcall              Forma de pasar los datos: los parámetros van por la
-                         pila y el resultado regresa en EAX.
-  printf("%d", x)        Imprime en pantalla; %d se cambia por el número.
-  return 0               Termina el programa sin errores.
 
 
 ====================================================================
