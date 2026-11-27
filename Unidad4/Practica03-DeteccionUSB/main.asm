@@ -1,8 +1,9 @@
-; ============================================================
-; Unidad 4 - Practica 03: Deteccion de USB
+; clase de DR.Medina 8-9hrs 
+; LEON FERNANDEZ ALEXIS JAVIER ; Unidad 4 - Practica 03: Deteccion de USB
 ; Muestra las unidades logicas disponibles (A:\ ... Z:\)
 ; usando la API de Windows GetLogicalDrives.
-; ============================================================
+
+; ....TRANSCRIPCION TAL CUAL DE CLASE
 INCLUDE Irvine32.inc
 GetLogicalDrives PROTO STDCALL      ; funcion de kernel32 (Windows)
 
@@ -45,6 +46,7 @@ Siguiente:
     cmp  unidad, 'Z'
     jbe  Revisar                    ; repetir hasta la Z
 
+;....AGREGADOS X ESTUDIANTE
 Actualizar:
     call Crlf
     mov  edx, OFFSET aviso
