@@ -1,7 +1,6 @@
-// ============================================================
+// ; clase de DR.Medina 8-9hrs ; LEON FERNANDEZ ALEXIS JAVIER 
 // Unidad 4 - Practica 02: Programacion hibrida (C + MASM)
 // main.c -> llama al procedimiento Sumar escrito en Sumar.asm
-// ============================================================
 #include <stdio.h>
 
 /* Llamado del procedimiento */
