@@ -1,7 +1,8 @@
-; ============================================================
+; clase de DR.Medina 8-9hrs 
+; LEON FERNANDEZ ALEXIS JAVIER 
+;RECORDAR EN CELDA EJE X ES COLUMNA Y EJE Y ES FILA 
 ; Unidad 4 - Practica 01: Colores y movimiento del cursor
 ; Lenguaje ensamblador (MASM + Irvine32)
-; ============================================================
 INCLUDE Irvine32.inc
 
 .data
