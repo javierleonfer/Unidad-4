@@ -1,7 +1,7 @@
-; ============================================================
+; clase de DR.Medina 8-9hrs 
+; LEON FERNANDEZ ALEXIS JAVIER 
 ; Unidad 4 - Practica 02: Programacion hibrida (C + MASM)
 ; Sumar.asm -> procedimiento que se llama desde main.c
-; ============================================================
 INCLUDE Irvine32.inc        ; ya define .model flat, stdcall
 
 OPTION casemap:none         ; distingue mayusculas/minusculas
