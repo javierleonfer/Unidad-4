@@ -3,11 +3,11 @@ UNIDAD 4 - PROGRAMACIÓN DE DISPOSITIVOS\
 Alumno: León Fernández Alexis Javier 23171137\
 
 
-\PRÁCTICA 01 - COLORES Y MOVIMIENTO DEL CURSOR\
+PRÁCTICA 01 - COLORES Y MOVIMIENTO DEL CURSOR\
 Archivo: main.asm\
 
 
-\¿Qué hace?\
+¿Qué hace?\
 Pone la consola con letra amarilla y fondo azul. Escribe "ABCD" en una
 posición de la pantalla, luego mueve el cursor encima de la "B", cambia el
 color a negro sobre blanco y escribe "XY". En pantalla queda "AXYD".
@@ -24,7 +24,7 @@ Al compilar y ejecutar debe mostrar:\
   4. Con otra tecla termina.
 
 
-\Procedimientos :\
+Procedimientos :\
   SetTextColor   Cambia el color. EAX = color de letra + (color de fondo * 16).
   Clrscr         Limpia la pantalla.
   WriteString    Escribe el texto cuya dirección está en EDX.
@@ -36,11 +36,11 @@ Colores: yellow = amarillo, blue = azul, black = negro, white = blanco.
 
 
 
-\PRÁCTICA 02 - PROGRAMACIÓN HÍBRIDA (C + ENSAMBLADOR)\
+PRÁCTICA 02 - PROGRAMACIÓN HÍBRIDA (C + ENSAMBLADOR)\
 Archivos: main.c y Sumar.asm
 
 
-\¿Qué hace?\
+¿Qué hace?\
 El programa en C tiene dos números (20 y 13) y llama a un procedimiento
 escrito en ensamblador para sumarlos. Ensamblador regresa el resultado y C
 lo imprime: "Resultado: 33".
@@ -54,11 +54,11 @@ Si sale un error de "unresolved external symbol _Sumar@8", VA revisar que Sumar.
 
 
 
-\PRÁCTICA 03 - DETECCIÓN DE USB\
+PRÁCTICA 03 - DETECCIÓN DE USB\
 Archivo: main.asm
 
 
-\¿Qué hace?\
+¿Qué hace?\
 Muestra la lista de unidades que hay en la computadora (C:\, D:\, etc.).
 Si se conecta o se quita una USB y se presiona una tecla, la lista se
 actualiza. Con ESC se termina el programa.
@@ -78,7 +78,7 @@ Al compilar y ejecutar debe mostrar (las letras dependen de cada computadora):
 Si se conecta una USB y se presiona una tecla, aparece una letra nueva
 (por ejemplo E:\). Si se quita, desaparece.
 
-\Sintaxis usada:\
+Sintaxis usada:\
   PROTO STDCALL          Declara una función de Windows para poder usarla.
   INVOKE función         Llama a una función (forma corta de call).
   GetLogicalDrives       Función de Windows que regresa en EAX la máscara
