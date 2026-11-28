@@ -85,15 +85,4 @@ Sintaxis usada:\
                          de unidades.
   DWORD                  Variable de 4 bytes (32 bits).
   ?                      Variable sin valor inicial.
-  13, 10                 Salto de línea dentro de un texto.
-  'A'                    Un solo carácter.
-  Etiqueta:              Nombre de un punto del código al que se puede saltar.
-  cmp a, b               Compara dos valores.
-  test a, 1              Revisa si el bit 0 está encendido.
-  shr variable, 1        Recorre los bits una posición a la derecha.
-  inc variable           Suma 1.
-  jmp etiqueta           Salta siempre.
-  je  etiqueta           Salta si son iguales.
-  jne etiqueta           Salta si no son iguales.
-  jz  etiqueta           Salta si el resultado fue cero.
-  jbe etiqueta           Salta si es menor o igual.
+ 
